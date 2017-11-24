@@ -13,7 +13,7 @@ Thế nên những lúc này Hà Nội cần lắm những hơi ấm.
 
 Và như thấu hiểu được cái rét của Hà Nội.  
 
-Liveshow nhạc tình muôn thuở 5 sẽ chính thức chào Hà Nội vào ngày 03/12 tại cung văn hóa hữu nghị Hà Nội với mong muốn làm gia tăng thêm sức nóng, mang chút hơi ấm áp  trong những ngày Hà Nội chào Đông và đón những cơn gió lạnh.
+[Liveshow nhạc tình muôn thuở 5](https://bitbucket.org/ticketgo/ban-ve-su-kien/wiki/edit/liveshow-nhac-tinh-muon-tho-5) sẽ chính thức chào Hà Nội vào ngày 03/12 tại cung văn hóa hữu nghị Hà Nội với mong muốn làm gia tăng thêm sức nóng, mang chút hơi ấm áp  trong những ngày Hà Nội chào Đông và đón những cơn gió lạnh.
 
 Và Có thể nói “Liveshow nhạc tình muôn thuở 5” chính là đêm nhạc Bolero đẳng cấp của mọi lễ hội âm nhạc Bolero. 
 
