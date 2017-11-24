@@ -54,10 +54,12 @@ Biết đâu đấy bạn sẽ tìm ra những ý tưởng mới, những mục 
 
 Vậy làm sao để sở hữu một tấm vé  để tham gia sự kiện đây:
 
-Vấn đề này không hề quá khó khăn đâu nhé. Vô cùng thuận tiện bạn chỉ cần nhấc máy lên và liên hệ trực tiếp theo số điện thoại: 0243.788.00.99 hoặc 08.999.80.818 để book vé hoặc bạn cũng có thể đặt vé online trực tuyến thông qua website: www.ticketgo.vn
+Vấn đề này không hề quá khó khăn đâu nhé. Vô cùng thuận tiện bạn chỉ cần nhấc máy lên và liên hệ trực tiếp theo số điện thoại: 0243.788.00.99 hoặc 08.999.80.818 để book vé hoặc bạn cũng có thể đặt vé online trực tuyến thông qua website: [www.ticketgo.vn](https://ticketgo.vn/event/nhac-tinh-muon-thuo-5)
 
 Quá đơn giản đúng không nào. 
 
 Vậy thì còn băn khoăn suy nghĩ gì nữa, đặt vé ngay thôi!!!
+
+Theo dõi facebook thông tin sự kiện [nhạc tình muôn thuở 5](https://www.facebook.com/ticketgo.vn/posts/1997912407160406)
 
 
