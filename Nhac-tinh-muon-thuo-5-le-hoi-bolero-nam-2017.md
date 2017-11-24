@@ -19,6 +19,8 @@ Và Có thể nói “Liveshow nhạc tình muôn thuở 5” chính là đêm n
 
 Bởi quy mô hoàng tráng và quy tụ những dàn sao đẳng cấp hạng A trong dòng nhạc Bolero hiện nay. 
 
+![nhạc tình muôn thuở 5](https://ticketgo.vn/uploads/images/event-gallery/event_gallery-1c3037d3876c3358c2b17c625df2f744.jpg)
+
 ## Quy tụ dàn SAO hoành tránh nhất
 
 Các tên tuổi đình đám tham gia sự kiện có thể kế đến như:
